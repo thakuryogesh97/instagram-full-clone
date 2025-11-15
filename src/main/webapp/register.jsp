@@ -1,0 +1,10 @@
+<html><head><title>Register</title></head><body>
+<h2>Register</h2>
+<form action="auth" method="post">
+    <input type="hidden" name="action" value="register"/>
+    Username: <input type="text" name="username"/><br/>
+    Password: <input type="password" name="password"/><br/>
+    <button type="submit">Register</button>
+</form>
+<a href="login.jsp">Login</a>
+</body></html>

@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; margin:0; background:#fafafa; }
+.nav{ background: linear-gradient(90deg,#405de6,#5851db); color:white; padding:10px 20px; display:flex; justify-content:space-between; align-items:center;}
+.nav a{ color:white; text-decoration:none; margin-left:10px;}
+.hero{ text-align:center; padding:60px; }
+.btn{ background:#3897f0; color:white; padding:10px 18px; border-radius:6px; text-decoration:none;}
+.container{ width:900px; margin:20px auto; }
+.post{ background:white; border:1px solid #ececec; margin-bottom:20px; padding:10px; border-radius:6px; }
+.post img{ max-width:100%; height:auto; display:block; margin:0 auto; }
